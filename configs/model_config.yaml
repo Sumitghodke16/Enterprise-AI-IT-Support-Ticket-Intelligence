@@ -1,0 +1,28 @@
+# Placeholder configuration. Update only after dataset and mentor requirements are confirmed.
+classification:
+  text_column: null
+  category_target: null
+  priority_target: null
+  department_target: null
+  baseline_vectorizer: tfidf
+  candidate_estimators:
+    - logistic_regression
+    - linear_svm
+    - naive_bayes
+
+regression:
+  enabled: false
+  created_timestamp_column: null
+  resolved_timestamp_column: null
+  target_unit: hours
+
+retrieval:
+  embedding_model: null
+  vector_store: faiss
+  top_k: 5
+
+rag:
+  provider: null
+  model: null
+  require_source_tickets: true
+  human_review_required: true
