@@ -1,0 +1,6 @@
+actual_team,total_tickets,accepted_tickets,rejected_tickets,acceptance_rate_pct,rejection_rate_pct,accepted_accuracy_pct
+Billing,6661,4874,1787,73.17,26.83,100.0
+Engineering,9703,2718,6985,28.01,71.99,100.0
+Security,3178,3082,96,96.98,3.02,100.0
+Tier 1 Support,13742,8211,5531,59.75,40.25,98.06
+Tier 2 Support,8322,1203,7119,14.46,85.54,6.65

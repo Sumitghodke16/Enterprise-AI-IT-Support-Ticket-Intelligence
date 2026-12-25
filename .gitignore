@@ -45,3 +45,68 @@ artifacts/vector_index/*
 .DS_Store
 Thumbs.db
 *.log
+# Week 3: local models, checkpoints and generated caches
+models/
+backups/
+*.npy
+*.npz
+*.parquet
+*.feather
+*.arrow
+*.h5
+*.hdf5
+*.onnx
+*.tflite
+*.ckpt
+*.safetensors
+*.zip
+*.tar
+*.tar.gz
+
+# Temporary experiment outputs
+.ipynb_checkpoints/
+# Raw dataset at project root
+/IT_Support_Tickets.csv
+
+# Notebook-generated artifacts and backups
+notebooks/artifacts/
+notebooks/backup_before_output_cleanup/
+
+# Generated report outputs
+reports/week2_notebook_outputs/
+reports/week3_resolution_outputs/
+reports/week3_assigned_team_outputs/
+
+# Temporary exports
+/markdown_export.txt
+/t -q
+# Raw dataset at project root
+/IT_Support_Tickets.csv
+
+# All generated model and experiment artifacts
+/artifacts/
+/notebooks/artifacts/
+notebooks/backup_before_output_cleanup/
+
+# Week 3 generated data and backups
+/reports/week3_assigned_team_backup.zip
+/reports/week3_resolution_outputs/
+/reports/week3_assigned_team_outputs/
+/reports/week3_triage/
+
+# Week 2 generated outputs
+/reports/week2_notebook_outputs/
+
+# Large or sensitive ticket-level report exports
+/reports/all_target_confusion_errors.csv
+/reports/cluster_label_conflict_summary.csv
+/reports/near_duplicate_cluster_overlap_audit.csv
+/reports/near_duplicate_cluster_summary.csv
+/reports/near_duplicate_provisional_cluster_map.csv
+/reports/near_duplicate_provisional_pair_audit.csv
+/reports/near_duplicate_provisional_summary.csv
+/reports/priority_error_examples.csv
+
+# Temporary files
+/markdown_export.txt
+/t -q
