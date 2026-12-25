@@ -245,3 +245,142 @@ This repository is an organised project scaffold. No dataset, trained model, ben
 ## Acknowledgement
 
 Prepared as the working repository for the six-week hands-on project and training internship program by The IoT Academy, powered by upSkiLL Campus. Follow official program instructions for attribution and permitted use of program materials.
+
+
+
+
+# Enterprise AI IT Support Ticket Intelligence
+
+> **Internship Project | The IoT Academy × upSkill Campus | Six-Week Program**
+
+An end-to-end machine learning and NLP project focused on analyzing IT support tickets, classifying incoming issues, recommending support teams, and estimating ticket resolution time.
+
+## Project Overview
+
+IT support teams handle large volumes of tickets with different categories, priorities, and resolution requirements. This project explores how machine learning and NLP can support more consistent ticket classification, team assignment, and resolution-time estimation.
+
+The project is being developed through a structured, week-by-week workflow covering data analysis, preprocessing, classical machine learning, transformer models, evaluation, and confidence-based triage.
+
+## Project Progress
+
+### Week 1 — Data Exploration and Quality Assessment
+
+- Loaded and explored the IT support ticket dataset.
+- Performed exploratory data analysis (EDA).
+- Examined numerical and categorical variables.
+- Investigated missing values, duplicates, and data-quality issues.
+- Identified invalid resolution-time values and other inconsistencies.
+- Documented data-quality observations and cleaning requirements.
+
+### Week 2 — Text Preprocessing and Classical ML Baselines
+
+- Developed reusable text preprocessing workflows.
+- Applied PII masking to ticket descriptions.
+- Implemented TF-IDF feature extraction.
+- Trained classical machine learning baselines:
+  - Logistic Regression
+  - Complement Naive Bayes
+  - Linear SVM
+  - Dummy Classifier
+- Evaluated category, priority, and assigned-team classification.
+- Investigated class imbalance, confidence thresholds, duplicate-aware splitting, and data leakage.
+- Performed model error analysis.
+
+### Week 3 — Transformer Models, Team Triage and Regression
+
+- Generated sentence embeddings using Sentence Transformers.
+- Experimented with DistilBERT fine-tuning.
+- Conducted template-holdout evaluation to investigate generalization.
+- Compared classification models and evaluated their limitations.
+- Developed confidence-based assigned-team triage analysis.
+- Built resolution-time regression experiments.
+- Evaluated prediction errors across categories, priorities, teams, and resolution-duration groups.
+
+## Selected Experimental Results
+
+### Assigned-Team Confidence Triage
+
+At a confidence threshold of 0.80:
+
+| Metric | Result |
+|---|---:|
+| Automatic assignment coverage | 48.28% |
+| Accuracy among accepted predictions | 93.62% |
+| Manual review coverage | 51.72% |
+
+The results demonstrate the trade-off between automatic assignment coverage and prediction reliability.
+
+### Resolution-Time Regression
+
+| Model | MAE |
+|---|---:|
+| Ridge with log-transformed target | 69.97 hours |
+| Dummy Median | 81.62 hours |
+| Ridge | 82.31 hours |
+
+The log-target Ridge model achieved the lowest MAE among these experiments. However, the analysis identified substantial underestimation for tickets requiring more than 168 hours.
+
+## Important Evaluation Limitations
+
+- Very high classification scores on the official split require careful interpretation because normalized ticket templates overlap across the split.
+- A separate template-holdout experiment was conducted to investigate generalization to unseen templates.
+- Confidence-based automatic assignment does not guarantee correctness for every support team.
+- Resolution-time regression struggles with long-duration tickets.
+- These are experimental results, not evidence of production readiness.
+
+## Technology Stack
+
+- **Programming:** Python, SQL
+- **Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn
+- **NLP:** TF-IDF, Sentence Transformers, DistilBERT
+- **Deep Learning:** PyTorch, Transformers
+- **Development:** Jupyter Notebook, VS Code
+- **Version Control:** Git and GitHub
+
+## Repository Structure
+
+```text
+enterprise-ai-it-support-ticket-intelligence/
+│
+├── notebooks/
+│   ├── Week 1: EDA and data quality
+│   ├── Week 2: Preprocessing and ML baselines
+│   └── Week 3: Transformer experiments and regression
+│
+├── src/
+│   └── ticket_intelligence/
+│
+├── reports/
+│   ├── Week 2 evaluation reports
+│   ├── Week 3 model comparison
+│   ├── Leakage analysis
+│   ├── Resolution-time analysis
+│   └── Assigned-team triage
+│
+├── docs/
+├── tests/
+├── scripts/
+├── .gitignore
+└── README.md
+```
+
+## Data Privacy
+
+- Raw ticket datasets are excluded from the public repository.
+- Credentials and API keys must never be committed.
+- Large model weights, generated embeddings, and ticket-level exports are excluded.
+- Only selected aggregate evaluation results and approved project documentation are published.
+
+## Current Project Status
+
+**Completed:** Weeks 1–3 experimental work.
+
+**Next:** Continue implementation, testing, evaluation, and documentation as the internship project progresses.
+
+## Author
+
+**Sumit Ghodke**
+
+- [GitHub](https://github.com/Sumitghodke16)
+- [LinkedIn](https://www.linkedin.com/in/sumit-ghodke-a45a82205/)
